@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Blade & Fade - Barber Shop</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body { margin:0; font-family:Arial, sans-serif; background-color:#0b1020; color:white; }
+    header { padding:60px 20px; text-align:center; }
+    header h1 { font-size:2.5em; margin-bottom:10px; }
+    header p { opacity:0.8; max-width:600px; margin:0 auto; }
+    nav { background: rgba(255,255,255,0.05); padding:10px 20px; display:flex; justify-content:center; gap:20px; position:sticky; top:0; }
+    nav a { color:#8aa0ff; text-decoration:none; font-weight:bold; }
+    section { padding:50px 20px; max-width:1000px; margin:0 auto; }
+    .services { display:flex; flex-wrap:wrap; gap:20px; }
+    .card { background:#11183a; padding:20px; border-radius:8px; flex:1 1 250px; }
+    footer { padding:20px; text-align:center; opacity:0.7; }
+    @media (max-width:600px){ nav{flex-direction:column;} .services {flex-direction:column;} }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#team">Barbers</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <header>
+    <h1>Blade & Fade</h1>
+    <p>Sharp cuts, clean fades & precision beards in Stockton-on-Tees. Walk-ins welcome.</p>
+    <p><a href="tel:+441642000000" style="color:#a1ffef;">Call +44 1642 000000</a></p>
+  </header>
+  <section id="services">
+    <h2>Services</h2>
+    <div class="services">
+      <div class="card">
+        <h3>Skin Fade</h3>
+        <p>Tight smooth gradation with detailed finish.</p>
+      </div>
+      <div class="card">
+        <h3>Classic Cut</h3>
+        <p>Timeless scissor work for a clean look.</p>
+      </div>
+      <div class="card">
+        <h3>Beard Trim</h3>
+        <p>Line-up and beard shaping with hot towel.</p>
+      </div>
+    </div>
+  </section>
+  <section id="pricing">
+    <h2>Pricing</h2>
+    <ul>
+      <li>Skin Fade — £16</li>
+      <li>Classic Cut — £14</li>
+      <li>Beard Trim — £10</li>
+      <li>Cut + Beard — £22</li>
+    </ul>
+  </section>
+  <section id="team">
+    <h2>Barbers</h2>
+    <div class="services">
+      <div class="card">
+        <h3>Ali</h3>
+        <p>Fades & textured crops specialist.</p>
+      </div>
+      <div class="card">
+        <h3>Mo</h3>
+        <p>Beards and hot towel finishes.</p>
+      </div>
+      <div class="card">
+        <h3>Sam</h3>
+        <p>Classic scissors & comb.</p>
+      </div>
+    </div>
+  </section>
+  <section id="contact">
+    <h2>Find Us</h2>
+    <p>123 High Street, Stockton-on-Tees, TS18 1AA</p>
+    <p>Open Mon–Sat 09:00–19:00, Sun 10:00–16:00</p>
+    <p>Phone: <a href="tel:+441642000000" style="color:#a1ffef;">+44 1642 000000</a></p>
+    <p>Email: <a href="mailto:book@bladeandfade.example" style="color:#a1ffef;">book@bladeandfade.example</a></p>
+  </section>
+  <footer>
+    <small>© 2025 Blade & Fade. All rights reserved.</small>
+  </footer>
+</body>
+</html>
